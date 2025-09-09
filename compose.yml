@@ -20,7 +20,7 @@ services:
       - certbot-etc:/etc/letsencrypt
       - certbot-var:/var/lib/letsencrypt
       - web-root:/var/www/html
-    command: certonly --webroot --webroot-path=/var/www/html --email info@qubit.com.ng --agree-tos --no-eff-email -d delasalleschool.com 
+    command: certonly --webroot --webroot-path=/var/www/html --email info@qubit.com.ng --agree-tos --no-eff-email -d delasalleschool.com -d www.delasalleschool.com
 networks:
   app2net:
     driver: bridge
