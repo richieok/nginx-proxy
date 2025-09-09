@@ -3,4 +3,4 @@ FROM nginx:alpine
 # COPY static /usr/share/nginx/html
 
 # Copy the nginx configuration file
-# COPY dev/nginx.conf /etc/nginx/nginx.conf
+COPY dev/nginx.conf /etc/nginx/nginx.conf
